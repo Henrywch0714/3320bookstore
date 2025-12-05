@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Online Bookstore</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+        form { display: inline-block; text-align: left; border: 1px solid #ccc; padding: 20px; border-radius: 10px; }
+        input[type="text"] { width: 200px; }
+        input[type="submit"] { margin-left: 10px; }
+    </style>
+</head>
+<body>
+    <h1>Online Bookstore</h1>
+    <h3>Please choose either ISBN or Author to search books:</h3>
+    
+    <form action="QueryServlet" method="post">
+        <p>
+            <label>Search by ISBN:</label>
+            <input type="text" name="isbn">
+            <input type="submit" value="Search">
+        </p>
+    </form>
+    
+    <br>
+    <span>OR</span>
+    <br><br>
+
+    <form action="QueryServlet" method="post">
+        <p>
+            <label>Search by Author:</label>
+            <input type="text" name="author">
+            <input type="submit" value="Search">
+        </p>
+    </form>
+
+    <br><br>
+    <!-- 方便测试，添加一个管理员登录入口 -->
+    <a href="login.jsp">Admin Login</a>
+</body>
+</html>
